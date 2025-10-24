@@ -24,6 +24,10 @@
 
 # AAX SDK
 
+## MODIFICATION
+
+This branch is modified to be slim. All examples and documentation has been stripped.
+
 ## Prerequisites
 
 To access the AAX SDK, first sign up as an AAX developer at
